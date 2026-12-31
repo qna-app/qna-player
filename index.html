@@ -141,6 +141,35 @@ section{margin-top:58px}
   .chips span{font-size:14.5px}
   .row b{font-size:16.5px}
 }
+
+/* ===== تمييز الأقسام وفخامة إضافية ===== */
+.hero{position:relative;padding:52px 26px 40px;border-radius:48px 48px 34px 34px;
+ background:radial-gradient(700px 380px at 50% -10%,rgba(255,233,168,.28),transparent 62%),linear-gradient(165deg,rgba(14,122,95,.72),rgba(4,35,28,.88) 70%);
+ border:1px solid rgba(217,180,91,.8);box-shadow:0 38px 90px rgba(0,0,0,.55),inset 0 0 0 6px rgba(4,35,28,.35),inset 0 0 0 7px rgba(217,180,91,.35)}
+.hero::before{content:"";position:absolute;inset:14px;border:1px solid rgba(255,233,168,.28);border-radius:40px 40px 28px 28px;pointer-events:none}
+.btn{border-radius:999px;background:linear-gradient(180deg,#ffeeb8,#e9c766 45%,#b98220);box-shadow:0 22px 50px rgba(0,0,0,.55),0 0 46px rgba(217,180,91,.5),inset 0 2px 0 #fffdf0,inset 0 -3px 0 rgba(120,80,0,.45)}
+.btn svg{background:rgba(43,29,0,.14);border-radius:50%;padding:6px;width:40px;height:40px}
+/* الأقسام: بطاقات مقوسة طويلة، أيقونة داخل قبة بلون القسم */
+.c-quran,.c-nasheed,.c-dua{border-radius:120px 120px 30px 30px;text-align:center;padding:38px 24px 30px}
+.c-quran .ic,.c-nasheed .ic,.c-dua .ic{margin:0 auto 18px;width:86px;height:86px;border-radius:50% 50% 22px 22px}
+.c-quran .ic{background:radial-gradient(circle at 50% 20%,#7fe3c0,#0a5c46 72%);color:#fff8e6;border-color:#ffe9a8;box-shadow:0 0 0 6px rgba(127,227,192,.16),0 16px 34px rgba(0,0,0,.4)}
+.c-nasheed .ic{background:radial-gradient(circle at 50% 20%,#9fc2ff,#1b3560 72%);color:#eef4ff;border-color:#cfe0ff;box-shadow:0 0 0 6px rgba(159,194,255,.15),0 16px 34px rgba(0,0,0,.4)}
+.c-dua .ic{background:radial-gradient(circle at 50% 20%,#d9b8ff,#4a2f7d 72%);color:#f7efff;border-color:#e6d4ff;box-shadow:0 0 0 6px rgba(217,184,255,.15),0 16px 34px rgba(0,0,0,.4)}
+.c-quran .ic svg,.c-nasheed .ic svg,.c-dua .ic svg{width:40px;height:40px}
+/* المزايا: صفوف زجاجية بأيقونة دائرية ذهبية/زمردية متناوبة */
+.feat{border-radius:24px 24px 24px 6px;background:linear-gradient(140deg,rgba(255,248,230,.16),rgba(10,92,70,.34) 58%,rgba(4,35,28,.62))}
+.feat .ic{border-radius:50%;background:radial-gradient(circle at 35% 25%,#ffeeb8,#d9ae45 58%,#9a6d14);color:#2b1d00;border-color:#fff3cf;box-shadow:0 0 0 5px rgba(217,180,91,.18),0 14px 30px rgba(0,0,0,.42)}
+.feat:nth-child(even){border-radius:24px 24px 6px 24px}
+.feat:nth-child(even) .ic{background:radial-gradient(circle at 35% 25%,#a7f0d2,#12805f 58%,#05402f);color:#fff8e6;border-color:#bff0da;box-shadow:0 0 0 5px rgba(127,227,192,.16),0 14px 30px rgba(0,0,0,.42)}
+/* خطوات التثبيت: خط زمني بعلامات معيّنة ذهبية */
+.steps-grid{position:relative}
+.step{border-radius:14px 34px 14px 34px;background:linear-gradient(160deg,rgba(217,180,91,.20),rgba(4,35,28,.72) 62%);border-color:rgba(255,233,168,.65)}
+.step .num{border-radius:16px;transform:rotate(45deg);background:linear-gradient(145deg,#fff0bd,#d9ae45 55%,#8a5f0e);box-shadow:0 0 0 6px rgba(217,180,91,.16),0 16px 32px rgba(0,0,0,.45)}
+.step .num span{transform:rotate(-45deg);display:block}
+.info{border-radius:14px 34px 14px 34px;background:linear-gradient(140deg,rgba(217,180,91,.18),rgba(4,35,28,.75))}
+.info svg{background:radial-gradient(circle at 35% 25%,#ffeeb8,#c1912c);color:#2b1d00;border-radius:50%;padding:7px;width:42px;height:42px}
+.sec-head h2{background:linear-gradient(180deg,#fff8e6,#ffe9a8 55%,#d9b45b);-webkit-background-clip:text;background-clip:text;color:transparent}
+@media(hover:hover){.card{transition:transform .25s ease,box-shadow .25s ease}.card:hover{transform:translateY(-5px);box-shadow:0 30px 62px rgba(0,0,0,.55),inset 0 1px 0 rgba(255,255,255,.2)}}
 </style>
 </head>
 <body>
@@ -254,24 +283,24 @@ section{margin-top:58px}
       <h2>خطوات التثبيت</h2>
       <p>التثبيت مباشر من هذه الصفحة، في خطوات قصيرة.</p>
     </div>
-    <div class="grid">
+    <div class="grid steps-grid">
       <article class="card step">
-        <div class="num">١</div>
+        <div class="num"><span>١</span></div>
         <h3>نزّل الملف</h3>
         <p>اضغط زر «تنزيل التطبيق مباشرة» في بداية الصفحة، وانتظر اكتمال تنزيل ملف التطبيق.</p>
       </article>
       <article class="card step">
-        <div class="num">٢</div>
+        <div class="num"><span>٢</span></div>
         <h3>افتح الملف</h3>
         <p>افتح الملف المنزّل من إشعار التنزيل أو من مجلد التنزيلات في هاتفك.</p>
       </article>
       <article class="card step">
-        <div class="num">٣</div>
+        <div class="num"><span>٣</span></div>
         <h3>اسمح بالتثبيت</h3>
         <p>إذا طلب هاتفك الإذن، اسمح بالتثبيت من المتصفح ثم عد وأكمل التثبيت.</p>
       </article>
       <article class="card step">
-        <div class="num">٤</div>
+        <div class="num"><span>٤</span></div>
         <h3>ابدأ الاستماع</h3>
         <p>افتح التطبيق واختر قسمك: القرآن الكريم، أو الأناشيد، أو الأدعية والأذكار.</p>
       </article>
