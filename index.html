@@ -4,50 +4,284 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>مشغل قرآن وأدعية وأناشيد</title>
-<meta name="description" content="صفحة تنزيل تطبيق مشغل قرآن وأدعية وأناشيد لأندرويد">
+<meta name="description" content="صفحة تنزيل تطبيق مشغل قرآن وأدعية وأناشيد لأندرويد: تلاوات قرآنية بأصوات جميلة، وأناشيد بدون موسيقى، وأدعية وأذكار للتحصين.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cairo:wght@400;600;700;800;900&display=swap" rel="stylesheet">
 <style>
-*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Tahoma,Arial,sans-serif;background:radial-gradient(1000px 600px at 50% -10%,#0e7a5f,#063f33 55%,#042a22);color:#fff8e6;line-height:1.9}
-main{max-width:880px;margin:auto;padding:42px 20px 30px;text-align:center}
-.logo{width:104px;height:104px;margin:auto;border:2px solid #d9b45b;border-radius:32px;display:grid;place-items:center;font-size:52px;background:linear-gradient(145deg,#0b6b52,#04362b);box-shadow:0 18px 45px #0008}
-h1{font-size:clamp(32px,7vw,56px);line-height:1.35;margin:22px 0 6px;color:#ffe9a8}
-.sub{font-size:clamp(17px,3.5vw,22px);color:#e9f5ee;margin:0 auto 28px;max-width:680px}
-.btn{display:block;max-width:520px;margin:0 auto;padding:18px 24px;border-radius:22px;background:linear-gradient(180deg,#f3d27a,#c99b35);color:#2b1d00;font-size:24px;font-weight:800;text-decoration:none;box-shadow:0 14px 35px #0007}
-.note{color:#cfe8da;margin:14px 0 34px}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px;text-align:right}
-.card{background:#ffffff14;border:1px solid #d9b45b66;border-radius:24px;padding:22px;backdrop-filter:blur(8px)}
-.card h2{margin:0 0 8px;color:#ffe9a8;font-size:25px}.card p{margin:0;color:#eef7f1}
-.nasheed{background:linear-gradient(145deg,#13294d,#0a1830)}.dua{background:linear-gradient(145deg,#3b2560,#21133d)}
-section{margin-top:42px;text-align:right}section>h2{text-align:center;color:#ffe9a8;font-size:34px;margin:0 0 22px;text-shadow:0 4px 24px #0009}
-.features,.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:16px}
-.feature,.step{position:relative;overflow:hidden;background:linear-gradient(150deg,#ffffff1f,#ffffff08 55%,#d9b45b14);border:1px solid #d9b45b80;border-radius:28px;padding:24px 22px;box-shadow:0 18px 42px #0007,inset 0 1px 0 #ffffff2e;backdrop-filter:blur(10px)}
-.feature::before,.step::before{content:"";position:absolute;inset:0;background:radial-gradient(420px 180px at 85% -20%,#ffe9a83d,transparent 65%);pointer-events:none}
-.feature .icon,.step .num{position:relative;width:58px;height:58px;border-radius:19px;display:grid;place-items:center;margin-bottom:14px;background:linear-gradient(145deg,#f3d27a,#b98220);color:#173b2d;font-size:29px;font-weight:900;box-shadow:0 10px 26px #0007,inset 0 1px 0 #fff9}
-.feature h3,.step h3{position:relative;margin:0 0 7px;color:#ffe9a8;font-size:23px;line-height:1.5}
-.feature p,.step p{position:relative;margin:0;color:#eef7f1;font-size:17px;line-height:1.85}
-.step .num{border-radius:50%;font-size:25px}
+*{box-sizing:border-box}
+:root{
+  --gold:#d9b45b;--gold-l:#ffe9a8;--gold-d:#b98220;--cream:#fff8e6;--muted:#d7e9dc;
+  --emerald:#0a5c46;--deep:#04231c;
+}
+html{scroll-behavior:smooth}
+body{
+  margin:0;color:var(--cream);line-height:1.9;overflow-x:hidden;
+  font-family:"Cairo",system-ui,-apple-system,"Segoe UI",Tahoma,Arial,sans-serif;
+  background:
+    radial-gradient(1100px 620px at 50% -12%,rgba(23,150,110,.55),transparent 62%),
+    radial-gradient(800px 500px at 85% 30%,rgba(217,180,91,.13),transparent 60%),
+    linear-gradient(180deg,#07503d 0%,#053a2e 34%,#03241d 100%);
+  background-attachment:fixed;
+}
+/* زخرفة هندسية خفيفة */
+body::before{
+  content:"";position:fixed;inset:0;pointer-events:none;opacity:.16;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='96' height='96' viewBox='0 0 96 96'%3E%3Cg fill='none' stroke='%23d9b45b' stroke-width='1'%3E%3Crect x='24' y='24' width='48' height='48'/%3E%3Crect x='24' y='24' width='48' height='48' transform='rotate(45 48 48)'/%3E%3C/g%3E%3C/svg%3E");
+  background-size:96px 96px;
+}
+main{position:relative;max-width:920px;margin:auto;padding:44px 20px 56px}
+.hero{text-align:center}
+.badge{
+  display:inline-flex;align-items:center;gap:9px;padding:7px 20px;border-radius:999px;
+  border:1px solid rgba(217,180,91,.75);background:rgba(4,35,28,.55);
+  color:var(--gold-l);font-weight:700;font-size:15px;box-shadow:inset 0 1px 0 rgba(255,255,255,.18),0 10px 26px rgba(0,0,0,.35);
+}
+.badge i{width:9px;height:9px;border-radius:50%;background:var(--gold);box-shadow:0 0 12px var(--gold)}
+h1{
+  font-family:"Amiri","Cairo",serif;font-weight:700;
+  font-size:clamp(38px,8.5vw,68px);line-height:1.45;margin:20px 0 4px;
+  color:var(--cream);text-shadow:0 6px 34px rgba(0,0,0,.55);
+}
+.stars{color:var(--gold);letter-spacing:14px;font-size:15px;margin:2px 0 10px;text-indent:14px}
+.sub{font-size:clamp(17px,3.6vw,21px);color:#eef6ef;margin:0 auto 30px;max-width:700px;line-height:2}
+.btn{
+  display:flex;align-items:center;justify-content:center;gap:12px;
+  max-width:560px;margin:0 auto;padding:17px 26px;border-radius:20px;
+  background:linear-gradient(180deg,#f6d987,#d9ae45 55%,#c1912c);
+  color:#2b1d00;font-size:clamp(21px,4.6vw,26px);font-weight:900;text-decoration:none;
+  border:1px solid #ffe9a8;
+  box-shadow:0 18px 42px rgba(0,0,0,.5),0 0 34px rgba(217,180,91,.35),inset 0 1px 0 #fffbe9;
+  transition:transform .15s ease,box-shadow .15s ease;
+}
+.btn:active{transform:translateY(2px) scale(.99);box-shadow:0 8px 22px rgba(0,0,0,.5),inset 0 2px 8px rgba(120,80,0,.35)}
+.btn svg{width:27px;height:27px;flex:none}
+.note{color:var(--muted);margin:16px auto 0;font-size:16px;max-width:620px}
+
+/* نموذج الهاتف */
+.phone{
+  max-width:470px;margin:44px auto 6px;padding:34px 26px 24px;text-align:center;color:#173b2d;
+  background:linear-gradient(180deg,#fffaf0,#fdf3dc 60%,#f7ead0);
+  border:1px solid rgba(217,180,91,.85);border-radius:44px;
+  box-shadow:0 34px 80px rgba(0,0,0,.55),0 0 0 8px rgba(255,248,230,.06),inset 0 1px 0 #fff;
+}
+.dome{
+  width:150px;height:118px;margin:0 auto 6px;display:grid;place-items:end center;padding-bottom:14px;
+  border:2px solid #c9a24a;border-bottom:none;border-radius:90px 90px 0 0;
+  background:radial-gradient(120px 90px at 50% 100%,rgba(217,180,91,.28),transparent 70%);
+}
+.dome svg{width:56px;height:56px;color:#0a5c46}
+.phone h2{font-family:"Amiri","Cairo",serif;font-size:31px;line-height:1.5;margin:4px 0 0;color:#123c2e}
+.phone .stars{margin:0 0 16px;font-size:12px}
+.chips{display:flex;gap:9px;justify-content:center;margin-bottom:16px}
+.chips span{flex:1;padding:7px 4px;border-radius:999px;border:1.5px solid #b9c9bc;background:#fffdf6;font-weight:800;font-size:16px;color:#33523f}
+.chips span.on{background:linear-gradient(180deg,#0e7a5f,#07503d);border-color:#07503d;color:#fff8e6;box-shadow:0 8px 20px rgba(7,80,61,.35)}
+.rows{display:grid;gap:11px;text-align:right}
+.row{
+  display:flex;align-items:center;gap:13px;padding:12px 16px;border-radius:18px;
+  background:#fffdf7;border:1px solid #e6dcc0;box-shadow:0 6px 16px rgba(90,70,20,.09);
+}
+.row .n{
+  flex:none;width:38px;height:38px;border-radius:12px;display:grid;place-items:center;
+  background:linear-gradient(145deg,#f3d27a,#c99b35);color:#3a2a00;font-weight:900;font-size:18px;
+  box-shadow:inset 0 1px 0 #fffbe9,0 5px 12px rgba(160,120,30,.3);
+}
+.row b{display:block;font-size:18px;line-height:1.5;color:#173b2d}
+.row small{display:block;color:#6d7a6a;font-size:14px;line-height:1.6}
+.row .play{margin-inline-start:auto;flex:none;width:34px;height:34px;border-radius:50%;display:grid;place-items:center;background:#eef5ee;color:#0a5c46}
+.row .play svg{width:15px;height:15px}
+.pnav{display:flex;gap:8px;margin-top:18px;padding-top:16px;border-top:1px solid #e6dcc0}
+.pnav span{flex:1;padding:8px 2px;border-radius:999px;font-weight:800;font-size:15px;color:#5c6d5e}
+.pnav span.on{background:linear-gradient(180deg,#f3d27a,#d9ae45);color:#3a2a00;box-shadow:0 7px 18px rgba(180,135,40,.35)}
+
+/* الأقسام والمزايا والخطوات */
+section{margin-top:58px}
+.sec-head{text-align:center;margin-bottom:26px}
+.sec-head .rule{width:74px;height:3px;margin:0 auto 16px;border-radius:3px;background:linear-gradient(90deg,transparent,var(--gold),transparent)}
+.sec-head h2{font-family:"Amiri","Cairo",serif;font-size:clamp(30px,6vw,42px);line-height:1.5;margin:0;color:var(--cream);text-shadow:0 5px 26px rgba(0,0,0,.5)}
+.sec-head p{margin:6px auto 0;color:var(--muted);max-width:640px;font-size:17px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(255px,1fr));gap:16px}
+.card{
+  position:relative;overflow:hidden;border-radius:28px;padding:26px 24px;
+  border:1px solid rgba(217,180,91,.55);
+  box-shadow:0 22px 48px rgba(0,0,0,.45),inset 0 1px 0 rgba(255,255,255,.16);
+}
+.card::after{content:"";position:absolute;inset:0;pointer-events:none;background:radial-gradient(420px 190px at 88% -25%,rgba(255,233,168,.28),transparent 65%)}
+.card .ic{
+  position:relative;z-index:1;width:58px;height:58px;border-radius:19px;display:grid;place-items:center;margin-bottom:15px;
+  background:rgba(255,248,230,.13);border:1px solid rgba(255,233,168,.55);color:var(--gold-l);
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.25),0 10px 24px rgba(0,0,0,.3);
+}
+.card .ic svg{width:29px;height:29px}
+.card h3{position:relative;z-index:1;margin:0 0 7px;font-size:24px;line-height:1.55;color:#fff}
+.card p{position:relative;z-index:1;margin:0;color:#e9f3ec;font-size:16.5px;line-height:1.9}
+.c-quran{background:linear-gradient(150deg,#0e7a5f,#05402f 72%)}
+.c-nasheed{background:linear-gradient(150deg,#1b3560,#0a1830 72%)}
+.c-dua{background:linear-gradient(150deg,#4a2f7d,#21133d 72%)}
+.feat,.step{
+  background:linear-gradient(155deg,rgba(255,255,255,.13),rgba(255,255,255,.045) 55%,rgba(217,180,91,.10));
+  backdrop-filter:blur(8px);
+}
+.feat h3,.step h3{color:var(--gold-l);font-size:21.5px}
+.feat p,.step p{font-size:16px}
+.step .num{
+  position:relative;z-index:1;width:52px;height:52px;border-radius:50%;display:grid;place-items:center;margin-bottom:14px;
+  background:linear-gradient(145deg,#f6d987,#c1912c);color:#2b1d00;font-weight:900;font-size:23px;
+  border:1px solid #ffe9a8;box-shadow:0 12px 26px rgba(0,0,0,.4),inset 0 1px 0 #fffbe9;
+}
+.info{
+  display:flex;gap:14px;align-items:flex-start;margin-top:16px;padding:20px 22px;border-radius:24px;
+  background:rgba(4,35,28,.6);border:1px solid rgba(217,180,91,.5);color:#eef6ef;font-size:16px;
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.12);
+}
+.info svg{flex:none;width:26px;height:26px;color:var(--gold);margin-top:5px}
+@media (max-width:480px){
+  main{padding:34px 16px 46px}
+  .phone{padding:28px 18px 20px;border-radius:36px}
+  .chips span{font-size:14.5px}
+  .row b{font-size:16.5px}
+}
 </style>
 </head>
-<body><main>
-<div class="logo">۞</div>
-<h1>مشغل قرآن وأدعية وأناشيد</h1>
-<p class="sub">تلاوات بأصوات جميلة تطمئن لها القلوب، وأناشيد وأدعية في تطبيق واحد أنيق وسلس.</p>
-<a class="btn" href="https://github.com/qna-app/quran-nasheed-player/releases/download/v3.1/qna-player-3.1.apk">تنزيل التطبيق مباشرة</a>
-<p class="note">ملف APK لأجهزة أندرويد، والتحديثات تصلك داخل التطبيق بعد التثبيت.</p>
-<div class="grid">
-<article class="card"><h2>القرآن الكريم</h2><p>تلاوات بأصوات جميلة تطمئن لها القلوب.</p></article>
-<article class="card nasheed"><h2>أناشيد بدون موسيقى</h2><p>أناشيد دينية مختارة بعناية، صوتاً نقياً دون موسيقى.</p></article>
-<article class="card dua"><h2>أدعية وأذكار للتحصين</h2><p>مقاطع أدعية وأذكار للتحصين والطمأنينة.</p></article>
-</div>
-<section><h2>مزايا التطبيق</h2><div class="features">
-<article class="feature"><div class="icon">▶</div><h3>بحث يوتيوب صوتاً فقط</h3><p>للقرآن والأدعية والأناشيد بدون موسيقى.</p></article>
-<article class="feature"><div class="icon">⬇</div><h3>تنزيلات دون إنترنت</h3><p>ومفضلة وقوائم تشغيل تبقى معك في أي وقت.</p></article>
-<article class="feature"><div class="icon">◉</div><h3>وضع قيادة</h3><p>بأزرار كبيرة وإعدادات صوت متقدمة.</p></article>
-<article class="feature"><div class="icon">☾</div><h3>وضعان ليلي ونهاري</h3><p>وألوان خاصة بكل قسم من أقسام التطبيق.</p></article>
-<article class="feature"><div class="icon">↻</div><h3>تحديث داخل التطبيق</h3><p>ومراسلة مطوّر التطبيق من الإعدادات.</p></article>
-</div></section>
-<section><h2>خطوات التثبيت</h2><div class="steps">
-<article class="step"><div class="num">1</div><h3>نزّل التطبيق</h3><p>اضغط زر «تنزيل التطبيق مباشرة» في أعلى الصفحة.</p></article>
-<article class="step"><div class="num">2</div><h3>افتح الملف</h3><p>افتح ملف التطبيق بعد اكتمال التنزيل.</p></article>
-<article class="step"><div class="num">3</div><h3>أكمل التثبيت</h3><p>اسمح بالتثبيت من المتصفح إن طلب هاتفك ذلك، ثم أكمل التثبيت.</p></article>
-</div></section>
-</main></body></html>
+<body>
+<main>
+
+  <header class="hero">
+    <span class="badge"><i></i>تطبيق أندرويد • الإصدار 3.1</span>
+    <h1>مشغل قرآن وأدعية وأناشيد</h1>
+    <div class="stars">✦ ✦ ✦</div>
+    <p class="sub">تلاوات قرآنية بأصوات جميلة، وأناشيد بدون موسيقى، وأدعية وأذكار للتحصين — في تطبيق واحد أنيق وسلس يرافقك في سيارتك وهاتفك.</p>
+    <a class="btn" href="https://github.com/qna-app/quran-nasheed-player/releases/download/v3.1/qna-player-3.1.apk">
+      تنزيل التطبيق مباشرة
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m6.5 10.5 5.5 5.5 5.5-5.5"/><path d="M4 20h16"/></svg>
+    </a>
+    <p class="note">ملف APK لأجهزة أندرويد، والتحديثات تصلك داخل التطبيق بعد التثبيت.</p>
+  </header>
+
+  <div class="phone" aria-hidden="true">
+    <div class="dome">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 6c-1.8-1.6-4.2-2.4-7-2.4v13c2.8 0 5.2.8 7 2.4 1.8-1.6 4.2-2.4 7-2.4v-13c-2.8 0-5.2.8-7 2.4Z"/><path d="M12 6v13"/></svg>
+    </div>
+    <h2>مشغل قرآن وأدعية وأناشيد</h2>
+    <div class="stars">✦ ✦ ✦</div>
+    <div class="chips"><span class="on">القرآن الكريم</span><span>أناشيد</span><span>أدعية</span></div>
+    <div class="rows">
+      <div class="row"><span class="n">١</span><span><b>تلاوات قرآنية</b><small>بأصوات جميلة</small></span><span class="play"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></span></div>
+      <div class="row"><span class="n">٢</span><span><b>أناشيد بدون موسيقى</b><small>أصوات بشرية نقية</small></span><span class="play"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></span></div>
+      <div class="row"><span class="n">٣</span><span><b>أدعية وأذكار</b><small>للتحصين صباحاً ومساءً</small></span><span class="play"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></span></div>
+    </div>
+    <div class="pnav"><span class="on">الرئيسية</span><span>القنوات</span><span>المفضلة</span></div>
+  </div>
+
+  <section>
+    <div class="sec-head">
+      <div class="rule"></div>
+      <h2>ثلاثة أقسام في تطبيق واحد</h2>
+      <p>لكل قسم لونه الخاص الذي يرافقك في التطبيق كله، وتنقّل سريع بينها من الشريط السفلي.</p>
+    </div>
+    <div class="grid">
+      <article class="card c-quran">
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 6c-1.8-1.6-4.2-2.4-7-2.4v13c2.8 0 5.2.8 7 2.4 1.8-1.6 4.2-2.4 7-2.4v-13c-2.8 0-5.2.8-7 2.4Z"/><path d="M12 6v13"/></svg></div>
+        <h3>القرآن الكريم</h3>
+        <p>تلاوات بأصوات جميلة تطمئن لها القلوب.</p>
+      </article>
+      <article class="card c-nasheed">
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18V6l10-2v11"/><circle cx="6.5" cy="18" r="2.5"/><circle cx="16.5" cy="15" r="2.5"/></svg></div>
+        <h3>أناشيد بدون موسيقى</h3>
+        <p>أناشيد دينية بأصوات بشرية نقية فقط، دون موسيقى، لمن يفضّل السماع النقي.</p>
+      </article>
+      <article class="card c-dua">
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.5"/><path d="M12 8v8M8 12h8"/></svg></div>
+        <h3>أدعية وأذكار للتحصين</h3>
+        <p>أدعية وأذكار للتحصين صباحاً ومساءً، ورفقة هادئة ترافقك في يومك وطريقك.</p>
+      </article>
+    </div>
+  </section>
+
+  <section>
+    <div class="sec-head">
+      <div class="rule"></div>
+      <h2>مزايا صُممت لراحتك</h2>
+      <p>من البحث والتنزيل إلى القيادة وضبط الصوت، كل ما تحتاجه في متناول يدك.</p>
+    </div>
+    <div class="grid">
+      <article class="card feat">
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m20 20-4.8-4.8"/></svg></div>
+        <h3>بحث يوتيوب صوتاً فقط</h3>
+        <p>ابحث في يوتيوب عن القرآن والأدعية والأناشيد بدون موسيقى، واستمع صوتاً فقط دون فيديو.</p>
+      </article>
+      <article class="card feat">
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v11"/><path d="m7 9.5 5 5 5-5"/><path d="M4 19h16"/></svg></div>
+        <h3>تنزيلات دون إنترنت</h3>
+        <p>نزّل ما تحب واستمع إليه في أي وقت ومكان، دون حاجة إلى اتصال بالإنترنت.</p>
+      </article>
+      <article class="card feat">
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 16 5.6 9.5A2 2 0 0 1 7.5 8h9a2 2 0 0 1 1.9 1.5L20 16"/><path d="M3 16h18v3h-2.5M3 19h2.5"/><circle cx="7.5" cy="16.5" r="1.4"/><circle cx="16.5" cy="16.5" r="1.4"/></svg></div>
+        <h3>وضع القيادة</h3>
+        <p>أزرار كبيرة واضحة تسهل التحكم أثناء القيادة، وعلى سماعات السيارة.</p>
+      </article>
+      <article class="card feat">
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><path d="M5 7h9M18 7h1M5 12h3M12 12h7M5 17h11M20 17h-1"/><circle cx="16" cy="7" r="2.2"/><circle cx="10" cy="12" r="2.2"/><circle cx="18" cy="17" r="2.2"/></svg></div>
+        <h3>إعدادات الصوت</h3>
+        <p>اضبط طابع الصوت وطبقته حدة وعمقاً وسرعة التشغيل بما يناسب سمعك، في الأناشيد.</p>
+      </article>
+      <article class="card feat">
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12a8 8 0 1 1-2.3-5.6"/><path d="M20 3v4h-4"/></svg></div>
+        <h3>تحديث داخل التطبيق</h3>
+        <p>يصلك إشعار عند صدور إصدار جديد، وتحدّث من داخل التطبيق بضغطة واحدة.</p>
+      </article>
+      <article class="card feat">
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5.5" width="18" height="13" rx="2.5"/><path d="m4 7 8 6 8-6"/></svg></div>
+        <h3>مراسلة مطوّر التطبيق</h3>
+        <p>أرسل ملحوظاتك أو ما تواجهه من مشكلات من داخل التطبيق مباشرة إلى المطوّر.</p>
+      </article>
+      <article class="card feat">
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 14.5A8.5 8.5 0 1 1 9.5 4a7 7 0 0 0 10.5 10.5Z"/></svg></div>
+        <h3>وضعان ليلي ونهاري</h3>
+        <p>مظهر ليلي مريح للعين ونهاري مشرق، مع ألوان خاصة لكل قسم من أقسام التطبيق.</p>
+      </article>
+      <article class="card feat">
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20.5C6 16.5 3.5 13.2 3.5 9.8A4.6 4.6 0 0 1 12 6.6a4.6 4.6 0 0 1 8.5 3.2c0 3.4-2.5 6.7-8.5 10.7Z"/></svg></div>
+        <h3>مفضلاتك وقوائمك</h3>
+        <p>احفظ ما تحب في المفضلة، ورتّب قوائم تشغيلك الخاصة كما تشاء.</p>
+      </article>
+    </div>
+  </section>
+
+  <section>
+    <div class="sec-head">
+      <div class="rule"></div>
+      <h2>خطوات التثبيت</h2>
+      <p>التثبيت مباشر من هذه الصفحة، في خطوات قصيرة.</p>
+    </div>
+    <div class="grid">
+      <article class="card step">
+        <div class="num">١</div>
+        <h3>نزّل الملف</h3>
+        <p>اضغط زر «تنزيل التطبيق مباشرة» في بداية الصفحة، وانتظر اكتمال تنزيل ملف التطبيق.</p>
+      </article>
+      <article class="card step">
+        <div class="num">٢</div>
+        <h3>افتح الملف</h3>
+        <p>افتح الملف المنزّل من إشعار التنزيل أو من مجلد التنزيلات في هاتفك.</p>
+      </article>
+      <article class="card step">
+        <div class="num">٣</div>
+        <h3>اسمح بالتثبيت</h3>
+        <p>إذا طلب هاتفك الإذن، اسمح بالتثبيت من المتصفح ثم عد وأكمل التثبيت.</p>
+      </article>
+      <article class="card step">
+        <div class="num">٤</div>
+        <h3>ابدأ الاستماع</h3>
+        <p>افتح التطبيق واختر قسمك: القرآن الكريم، أو الأناشيد، أو الأدعية والأذكار.</p>
+      </article>
+    </div>
+    <div class="info">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 11v5"/><circle cx="12" cy="8" r=".6" fill="currentColor"/></svg>
+      <span>قد يعرض أندرويد تنبيهاً لأن التطبيق يثبّت من خارج متجر التطبيقات، وهذا طبيعي عند التثبيت المباشر، فاختر «التثبيت على أي حال» إن ظهرت لك.</span>
+    </div>
+  </section>
+
+</main>
+</body>
+</html>
