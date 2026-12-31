@@ -17,9 +17,14 @@ h1{font-size:clamp(32px,7vw,56px);line-height:1.35;margin:22px 0 6px;color:#ffe9
 .card{background:#ffffff14;border:1px solid #d9b45b66;border-radius:24px;padding:22px;backdrop-filter:blur(8px)}
 .card h2{margin:0 0 8px;color:#ffe9a8;font-size:25px}.card p{margin:0;color:#eef7f1}
 .nasheed{background:linear-gradient(145deg,#13294d,#0a1830)}.dua{background:linear-gradient(145deg,#3b2560,#21133d)}
-section{margin-top:34px;text-align:right}section>h2{text-align:center;color:#ffe9a8;font-size:32px}
-ul,ol{max-width:720px;margin:auto;padding-right:26px;font-size:18px}
-footer{margin-top:42px;color:#ffe9a8;font-weight:700}
+section{margin-top:42px;text-align:right}section>h2{text-align:center;color:#ffe9a8;font-size:34px;margin:0 0 22px;text-shadow:0 4px 24px #0009}
+.features,.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:16px}
+.feature,.step{position:relative;overflow:hidden;background:linear-gradient(150deg,#ffffff1f,#ffffff08 55%,#d9b45b14);border:1px solid #d9b45b80;border-radius:28px;padding:24px 22px;box-shadow:0 18px 42px #0007,inset 0 1px 0 #ffffff2e;backdrop-filter:blur(10px)}
+.feature::before,.step::before{content:"";position:absolute;inset:0;background:radial-gradient(420px 180px at 85% -20%,#ffe9a83d,transparent 65%);pointer-events:none}
+.feature .icon,.step .num{position:relative;width:58px;height:58px;border-radius:19px;display:grid;place-items:center;margin-bottom:14px;background:linear-gradient(145deg,#f3d27a,#b98220);color:#173b2d;font-size:29px;font-weight:900;box-shadow:0 10px 26px #0007,inset 0 1px 0 #fff9}
+.feature h3,.step h3{position:relative;margin:0 0 7px;color:#ffe9a8;font-size:23px;line-height:1.5}
+.feature p,.step p{position:relative;margin:0;color:#eef7f1;font-size:17px;line-height:1.85}
+.step .num{border-radius:50%;font-size:25px}
 </style>
 </head>
 <body><main>
@@ -33,17 +38,16 @@ footer{margin-top:42px;color:#ffe9a8;font-weight:700}
 <article class="card nasheed"><h2>أناشيد بدون موسيقى</h2><p>أناشيد دينية مختارة بعناية، صوتاً نقياً دون موسيقى.</p></article>
 <article class="card dua"><h2>أدعية وأذكار للتحصين</h2><p>مقاطع أدعية وأذكار للتحصين والطمأنينة.</p></article>
 </div>
-<section><h2>مزايا التطبيق</h2><ul>
-<li>بحث يوتيوب صوتاً فقط للقرآن والأدعية والأناشيد بدون موسيقى.</li>
-<li>تنزيلات دون إنترنت ومفضلة وقوائم تشغيل.</li>
-<li>وضع قيادة بأزرار كبيرة وإعدادات صوت متقدمة.</li>
-<li>وضعان ليلي ونهاري وألوان خاصة بكل قسم.</li>
-<li>تحديث داخل التطبيق ومراسلة مطوّر التطبيق.</li>
-</ul></section>
-<section><h2>خطوات التثبيت</h2><ol>
-<li>اضغط زر «تنزيل التطبيق مباشرة» في أعلى الصفحة.</li>
-<li>افتح ملف التطبيق بعد اكتمال التنزيل.</li>
-<li>اسمح بالتثبيت من المتصفح إن طلب هاتفك ذلك، ثم أكمل التثبيت.</li>
-</ol></section>
-<footer>إعداد وتصميم أبو زيد</footer>
+<section><h2>مزايا التطبيق</h2><div class="features">
+<article class="feature"><div class="icon">▶</div><h3>بحث يوتيوب صوتاً فقط</h3><p>للقرآن والأدعية والأناشيد بدون موسيقى.</p></article>
+<article class="feature"><div class="icon">⬇</div><h3>تنزيلات دون إنترنت</h3><p>ومفضلة وقوائم تشغيل تبقى معك في أي وقت.</p></article>
+<article class="feature"><div class="icon">◉</div><h3>وضع قيادة</h3><p>بأزرار كبيرة وإعدادات صوت متقدمة.</p></article>
+<article class="feature"><div class="icon">☾</div><h3>وضعان ليلي ونهاري</h3><p>وألوان خاصة بكل قسم من أقسام التطبيق.</p></article>
+<article class="feature"><div class="icon">↻</div><h3>تحديث داخل التطبيق</h3><p>ومراسلة مطوّر التطبيق من الإعدادات.</p></article>
+</div></section>
+<section><h2>خطوات التثبيت</h2><div class="steps">
+<article class="step"><div class="num">1</div><h3>نزّل التطبيق</h3><p>اضغط زر «تنزيل التطبيق مباشرة» في أعلى الصفحة.</p></article>
+<article class="step"><div class="num">2</div><h3>افتح الملف</h3><p>افتح ملف التطبيق بعد اكتمال التنزيل.</p></article>
+<article class="step"><div class="num">3</div><h3>أكمل التثبيت</h3><p>اسمح بالتثبيت من المتصفح إن طلب هاتفك ذلك، ثم أكمل التثبيت.</p></article>
+</div></section>
 </main></body></html>
